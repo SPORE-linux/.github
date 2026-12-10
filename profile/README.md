@@ -11,17 +11,17 @@
   <h2>Lightweight Void Linux. Native desktop aesthetics.</h2>
 
   <p>
-    <b>SPORE OS</b> is a modern Linux distribution built around a custom native desktop ecosystem written from scratch in Python, GTK3, and Cairo.
+    <b>SPORE OS</b> is a modern Linux distribution built on <b>Void Linux</b> and <code>runit</code>, featuring a custom native desktop ecosystem written from scratch in Python, GTK3, and Cairo.
   </p>
 
   <p>
-    Powered by a clean <code>runit</code> base with an idle footprint around <b>550 MB RAM</b>, it features the <b>SPORE Canopy</b> top bar with a dynamic central island, native apps, and an adaptive color engine that harmonizes the entire interface with your wallpaper in real time.
+    With an idle footprint around <b>550 MB RAM</b> and an adaptive color engine that harmonizes the interface with your wallpaper in real time, the system is actively evolving with weekly updates and dedicated native apps built specifically for SPORE OS.
   </p>
 
   <br>
 
   <p>
-    <sub>Public release <b>v0.0.1 Alpha</b> is currently in final preparation.</sub>
+    <sub>A working, open <b>0.0.3 Alpha</b> release will become available in <b>January 2027</b> — or even earlier.</sub>
   </p>
 
   <br>
