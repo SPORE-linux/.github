@@ -1,29 +1,18 @@
 <div align="center">
+  <img src="https://githubusercontent.com" alt="SPORE OS" width="100%" />
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./banner-light.png">
-    <img alt="SPORE OS — Soon" src="./banner-dark.png" width="880" style="border-radius: 16px;">
-  </picture>
-
-  <br><br>
+  <br /><br />
 
   <h2>Lightweight Void Linux. Native desktop aesthetics.</h2>
 
   <p>
-    <b>SPORE OS</b> is a modern Linux distribution built on <b>Void Linux</b> and <code>runit</code>, featuring a custom native desktop ecosystem written from scratch in Python, GTK3, and Cairo.
+    <strong>SPORE OS</strong> is a modern Linux distribution built on <strong>Void Linux</strong> and <code>runit</code>, featuring a custom native desktop ecosystem written from scratch in <strong>Python, GTK3, and Cairo</strong>.
   </p>
 
   <p>
-    With an idle footprint around <b>550 MB RAM</b> and an adaptive color engine that harmonizes the interface with your wallpaper in real time, the system is actively evolving with weekly updates and dedicated native apps built specifically for SPORE OS.
+    <code>~550 MB Idle RAM</code> &nbsp;•&nbsp;
+    <code>Real-Time Adaptive Color Engine</code> &nbsp;•&nbsp;
+    <code>labwc Wayland</code> &nbsp;•&nbsp;
+    <code>0.0.3 Alpha (Jan 2027 or earlier)</code>
   </p>
-
-  <br>
-
-  <p>
-    <sub>A working, open <b>0.0.3 Alpha</b> release will become available in <b>January 2027</b> — or even earlier.</sub>
-  </p>
-
-  <br>
-
 </div>
