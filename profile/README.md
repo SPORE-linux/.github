@@ -2,7 +2,7 @@
 
 # SPORE OS
 
-<img src="https://raw.githubusercontent.com/SPORE-linux/.github/main/profile/assets/logo.png" alt="SPORE OS Logo" width="92">
+<img src="https://raw.githubusercontent.com/SPORE-linux/.github/main/profile/assets/spore-mark.png" alt="SPORE OS Logo" width="92">
 
 **Lightweight Void Linux distribution with a custom native desktop ecosystem written in Python 3, GTK3 & Cairo.**
 
