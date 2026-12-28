@@ -6,47 +6,39 @@
 
 **Lightweight Void Linux distribution with a custom native desktop ecosystem written in Python 3, GTK3 & Cairo.**
 
-[![Version](https://shields.io)](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)
-[![Base](https://shields.io)](https://voidlinux.org)
-[![RAM](https://shields.io)](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)
-[![Telegram](https://shields.io)](https://t.me/SPOREOSfern)
-[![Discord](https://shields.io)](https://github.com/SPORE-linux)
+[![Download ISO](https://shields.io/badge/Download-Alpha%200.0.3%20ISO-a3e635?style=for-the-badge&logo=linux&logoColor=0f172a)](https://archive.org/details/spore-os-0.0.3-alpha-x-86-64)
+[![Base](https://shields.io/badge/Base-Void%20Linux%20(glibc)-478061?style=for-the-badge&logo=voidlinux&logoColor=white)](https://voidlinux.org)
+[![RAM](https://shields.io/badge/Idle%20RAM-~550%20MB-38bdf8?style=for-the-badge)](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)
+[![Telegram](https://shields.io/badge/Telegram-@SPOREOSfern-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SPOREOSfern)
+[![Discord](https://shields.io/badge/Discord-@rusl0n773-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)
 
 </div>
 
 ---
 
-### ✨ What is SPORE OS?
+### ⬇️ Download & Try SPORE OS
 
-**SPORE OS** is an independent Linux distribution developed by **Fern Organisation** on top of **Void Linux (`x86_64`, `glibc`, `runit`)**.  
-Instead of heavy desktop environments, SPORE OS pairs a stripped-down **X11 + XFCE** core with a cohesive, custom-built desktop layer written from scratch in **Python 3, GTK3, and Cairo**.
+> **Latest Release:** `SPORE OS Alpha 0.0.3 (x86_64)` • ~2.3 GB • Legacy BIOS & UEFI  
+> **Download Mirror (Internet Archive):** [Download SPORE-OS-0.0.3-alpha-x86_64.iso](https://archive.org/details/spore-os-0.0.3-alpha-x-86-64)  
+> **Release Notes & Guide:** [SPORE-OS-Alpha-0.0.3](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)  
+> **SHA256:** `ce1193a79ebb651e2b45f84a9613ca0a1f7a0bfa80e3ffe3759eadffb8c3ceef`
 
-* **Ultra-lightweight:** ~550 MB RAM at idle with preconfigured `zramen` (3 GB `zstd`) and `earlyoom`.
-* **Real-Time Adaptive Aesthetics:** Wallpaper-driven 24-segment HSV color extraction that dynamically recolors GTK3 themes, SVG icons, window borders, and X11 cursors.
-* **Over-The-Air (OTA) Updates:** Built-in GUI & CLI updater delivering patches, new wallpapers, icons, and UI improvements directly to installed systems.
-
----
-
-### 📦 Repositories
-
-| Repository | Description |
-| :--- | :--- |
-| **[SPORE-OS-Alpha-0.0.3](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)** | Base release source code, OOBE installer, desktop components (`spore-bar`, `spore-theme`, `spore-lock`, `spore-alttab`, `spore-settings`) & build scripts. |
-| **[spore-updates](https://github.com/SPORE-linux/spore-updates)** | Official Over-The-Air (OTA) update channel (`0.0.3.x` patches, assets, and system improvements). |
+*Note: Alpha 0.0.3 is an early public release. Built-in Over-The-Air (OTA) updates are active out of the box and continuously deliver fixes, new wallpapers, icons, and UI refinements.*
 
 ---
 
-### 🧩 Core Ecosystem
+### ✨ Key Highlights
 
-* **SPORE Canopy (`spore-bar`)** — 30px top dock with Privacy Dots (mic/camera indicators), XComposite live window thumbnails, Start Menu with built-in calculator, and PipeWire / Wi-Fi / Bluetooth popovers.
-* **Adaptive Theme Engine (`spore-theme`)** — Instant palette generation from any wallpaper with live SVG icon and X11 cursor compilation.
-* **Spore Lock & Alt+Tab (`spore-lock`, `spore-alttab`)** — Real-time GaussianBlur lock screen and MRU window switcher with live thumbnails.
-* **Built-in Apps & OOBE** — Graphical OOBE installer (with automatic NVIDIA proprietary driver setup), Settings Center, Calendar, Desktop Widgets, and OTA Updater.
+* **Ultra-Lightweight Core (~550 MB Idle RAM):** Stripped-down X11 + XFCE base (`xfwm4`, `xfsettingsd`, `xfdesktop`) on `Void Linux (glibc / runit)` with `zramen` (3 GB `zstd`) and `earlyoom`.
+* **SPORE Canopy (`spore-bar`):** Custom 30px top dock with Privacy Dots (mic/camera hardware indicators), live XComposite window thumbnails, Start Menu with built-in calculator, and PipeWire / Wi-Fi / Bluetooth popovers.
+* **Adaptive Theme Engine (`spore-theme`):** Real-time 24-segment HSV color extraction from any wallpaper — automatically recolors GTK3 themes, SVG icons, window borders, and X11 cursors.
+* **Spore Lock & MRU Alt+Tab:** GaussianBlur lock screen with multi-monitor support and live-thumbnail window switcher.
+* **Native Apps & OOBE Installer:** Graphical OOBE installer (with automatic NVIDIA proprietary driver detection), Settings Center, Calendar, Desktop Widgets, and OTA Updater.
 
 ---
 
-### 🌐 Community & Contact
+### 🌐 Community & Feedback
 
 * **Telegram Channel:** [t.me/SPOREOSfern](https://t.me/SPOREOSfern)
 * **Developer Discord:** `@rusl0n773`
-* **Bug Reports & Feedback:** Open an issue in [SPORE-OS-Alpha-0.0.3](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)
+* **Issues & Bug Reports:** [GitHub Issues](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/issues)
