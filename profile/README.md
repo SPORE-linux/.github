@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://githubusercontent.com" alt="SPORE OS" width="100%" />
+<img src="https://raw.githubusercontent.com/SPORE-linux/.github/main/profile/assets/logo.png" alt="SPORE OS Logo" width="88">
 
 # SPORE OS
 
