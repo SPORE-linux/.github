@@ -16,24 +16,31 @@
 
 ---
 
-### ⬇️ Download & Try SPORE OS
+### ⬇️ Download & Release Info
 
-> **Latest Release:** `SPORE OS Alpha 0.0.3 (x86_64)` • ~2.3 GB • Legacy BIOS & UEFI  
-> **Download Mirror (Internet Archive):** [Download SPORE-OS-0.0.3-alpha-x86_64.iso](https://archive.org/details/spore-os-0.0.3-alpha-x-86-64)  
-> **Release Notes & Guide:** [SPORE-OS-Alpha-0.0.3](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)  
+> **Release:** `SPORE OS Alpha 0.0.3 (x86_64)` • ~2.3 GB • Legacy BIOS & UEFI  
+> **Download ISO:** [Internet Archive Mirror](https://archive.org/details/spore-os-0.0.3-alpha-x-86-64) • **OTA Channel:** [spore-updates](https://github.com/SPORE-linux/spore-updates)  
 > **SHA256:** `ce1193a79ebb651e2b45f84a9613ca0a1f7a0bfa80e3ffe3759eadffb8c3ceef`
-
-*Note: Alpha 0.0.3 is an early public release. Built-in Over-The-Air (OTA) updates are active out of the box and continuously deliver fixes, new wallpapers, icons, and UI refinements.*
 
 ---
 
-### ✨ Key Highlights
+### 🗂️ System Architecture & Directory Map
 
-* **Ultra-Lightweight Core (~550 MB Idle RAM):** Stripped-down X11 + XFCE base (`xfwm4`, `xfsettingsd`, `xfdesktop`) on `Void Linux (glibc / runit)` with `zramen` (3 GB `zstd`) and `earlyoom`.
-* **SPORE Canopy (`spore-bar`):** Custom 30px top dock with Privacy Dots (mic/camera hardware indicators), live XComposite window thumbnails, Start Menu with built-in calculator, and PipeWire / Wi-Fi / Bluetooth popovers.
-* **Adaptive Theme Engine (`spore-theme`):** Real-time 24-segment HSV color extraction from any wallpaper — automatically recolors GTK3 themes, SVG icons, window borders, and X11 cursors.
-* **Spore Lock & MRU Alt+Tab:** GaussianBlur lock screen with multi-monitor support and live-thumbnail window switcher.
-* **Native Apps & OOBE Installer:** Graphical OOBE installer (with automatic NVIDIA proprietary driver detection), Settings Center, Calendar, Desktop Widgets, and OTA Updater.
+Click any module below to jump straight into its source directory inside **[SPORE-OS-Alpha-0.0.3](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3)**:
+
+| Directory | Module | Description |
+| :--- | :--- | :--- |
+| **[`viget/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/viget)** | **SPORE Canopy & Notifyd** | 30px top dock (`spore-bar`), Privacy Dots, XComposite live window thumbnails, Start Menu & notification daemon. |
+| **[`spore-theme/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/spore-theme)** | **Adaptive Theme Engine** | 24-segment HSV wallpaper color analyzer, dynamic GTK3 palette generator & `xfwm4` window border builder. |
+| **[`icons/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/icons)** | **Dynamic Icon & Cursor Sync** | Real-time SVG folder recoloring & X11 cursor compilation (`rsvg-convert` + `xcursorgen`). |
+| **[`lock/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/lock)** | **Spore Lock** | Real-time `GaussianBlur` lock screen with multi-monitor support & async PAM/shadow auth. |
+| **[`switcher/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/switcher)** | **MRU Alt+Tab Switcher** | Low-level `python-xlib` window switcher with live cached thumbnails (`spore-alttab`). |
+| **[`settings/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/settings)** | **Settings Center** | Modular GTK3 control panel for appearance, wallpapers, panel layout & system options. |
+| **[`calendar/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/calendar)** | **SPORE Calendar** | Custom Cairo/GTK3 organizer with Month/Week/Day views, tags & dynamic SVG date icon. |
+| **[`display/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/display)** | **Display Configurator** | Multi-monitor layout & resolution manager (`spore-display`) with 12-second safe rollback. |
+| **[`widgets/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/widgets)** | **Desktop Widgets** | Lightweight Cairo desktop clock & system widgets synced to the active panel accent color. |
+| **[`oobe/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/oobe)** | **OOBE & Installer** | First-boot setup wizard & graphical disk installer with automatic NVIDIA proprietary driver detection. |
+| **[`update/`](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/tree/main/update)** | **OTA System Updater** | Over-The-Air update client (`spore-update.py` + GTK3 GUI) syncing patches from [`spore-updates`](https://github.com/SPORE-linux/spore-updates). |
 
 ---
 
@@ -41,4 +48,4 @@
 
 * **Telegram Channel:** [t.me/SPOREOSfern](https://t.me/SPOREOSfern)
 * **Developer Discord:** `@rusl0n773`
-* **Issues & Bug Reports:** [GitHub Issues](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/issues)
+* **Bug Reports & Ideas:** [GitHub Issues](https://github.com/SPORE-linux/SPORE-OS-Alpha-0.0.3/issues)
