@@ -14,6 +14,11 @@
 
 </div>
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SPORE-linux/.github/main/profile/assets/desktop-preview.png" alt="SPORE OS Desktop Preview" width="100%">
+</p>
+
 ---
 
 ### ⬇️ Download & Release Info
